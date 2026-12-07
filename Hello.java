@@ -6,5 +6,6 @@ public class Hello {
          System.out.println("welcome to Github");
           System.out.println("changes commited");
            System.out.println("completed");
+         System.out.println("changes commited");
     }
 }
