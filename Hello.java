@@ -4,5 +4,6 @@ public class Hello {
         System.out.println("Welcome to Git Merging");
          System.out.println("Student Details: Priya");
          System.out.println("welcome to Github");
+         System.out.println("changes commited");
     }
 }
